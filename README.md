@@ -25,14 +25,15 @@ A high-fidelity, terminal-based system telemetry and security audit suite design
    ```bash
    python main.py
    ```
-##🛠️ Tech Stack
+## 🛠️ Tech Stack
+
 **Language:** Python 3.12+
 
 **Rendering:** ANSI Escape Sequences & Unicode Braille Patterns
 
 **Library Requirements:** psutil, colorama
 
-##📌 Project Info
+## 📌 Project Info
 
 Developed by: **Syed Saad Bin Irfan**
 
